@@ -572,7 +572,7 @@ docker-compose.test.yml` команда подхватит боевой `docker-
     отключения нет, сообщение есть); напоминание триала и автокик не пишутся — кик уже
     в `invites`. Логика уведомлений от записи не зависит: `Record` неблокирующий.
     Экран — `docs/behavior/funnels.md`, хранение —
-    `docs/adr/0005-events-journal-separate-db.md`, термины — `CONTEXT.md` («Аналитика»).
+    `docs/adr/0005-events-journal-separate-db.md`, термины — `GLOSSARY.md` («Аналитика»).
 
 27. **Прокси до ЮKassa и «Моего налога».** Касса и ЮMoney не отвечают на TLS с IP этого сервера
     (с 29.10.2026), а `lknpd.nalog.ru` с 01.11.2026 не принимает с него даже TCP, поэтому при
@@ -622,7 +622,7 @@ bash scripts/install-node-exporter.sh <IP_СЕРВЕРА_БОТА>
 
 ### Domain docs
 
-Single-context: `CONTEXT.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
+Single-context: `GLOSSARY.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
 
 ## Ссылки (Документация)
 
@@ -645,4 +645,4 @@ Single-context: `CONTEXT.md` и `docs/adr/` в корне репозитория
 - **Общие приглашения**: `docs/behavior/referral-invites.md` — кто может создавать ссылки, лимиты, отзыв, кнопка «Поделиться» и архивные moderator-поля
 - **Тестовый стенд**: `docs/testing-stand.md` — запуск, изоляция от прода, пульт заглушки (срок, статус, трафик, устройства, отказы, задержки), чего на стенде нет
 - **Прокси до ЮKassa и «Моего налога»**: `docs/yookassa-proxy.md` — признаки блокировки, SSH-туннель, ограничение ключа, смена сервера-выхода, проверка
-- **Термины домена**: `CONTEXT.md`
+- **Термины домена**: `GLOSSARY.md`

@@ -282,4 +282,4 @@ fail-open). Проверяются: таблица статусов `isInsideCom
   «Информации»)
 - `internal/database/community.go`, `internal/database/db.go` — таблица
   `community_members`
-- `CONTEXT.md` — термины «Платящий», «Канал», «Заявка на вступление»
+- `GLOSSARY.md` — термины «Платящий», «Канал», «Заявка на вступление»
